@@ -1,4 +1,5 @@
 {
+  "funding": "https://github.com/sponsors/GetOutOfThatGarden",
   "name": "narrative-shift",
   "version": "1.0.0",
   "description": "NarrativeShift - Detect platform migration narratives and store on Solana",
